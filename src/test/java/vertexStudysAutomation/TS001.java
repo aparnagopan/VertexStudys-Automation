@@ -12,7 +12,7 @@ import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.BeforeSuite;
 import org.testng.annotations.Test;
 
-public class TestCase001 {
+public class TS001 {
 	WebDriver driver;
 		  
 	  @BeforeSuite
@@ -31,7 +31,7 @@ public class TestCase001 {
 	  }
 	 
      @Test
-      public void contactButton() {
+      public void contactButtonTC_UI001() {
 	  
 	  WebElement contactButton=driver.findElement(By.xpath("//a[@href='pages/contact.php']"));
 	  contactButton.click();
@@ -48,7 +48,7 @@ public class TestCase001 {
   }
   
       @Test
-      public void loginButton() {
+      public void loginButtonTC_UI002() {
 	  
 	  WebElement loginButton=driver.findElement(By.xpath("//a[@href='pages/login.php']"));
 	  loginButton.click();
@@ -61,7 +61,7 @@ public class TestCase001 {
 	    }
 	  
   	  @Test
-	  public void registerButton() {
+	  public void registerButtonTC_UI003() {
 		  
 		  WebElement registerButton=driver.findElement(By.xpath("//a[@href='pages/register.php']"));
 		  registerButton.click();
